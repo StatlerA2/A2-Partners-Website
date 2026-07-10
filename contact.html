@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — A2 Investment Partners</title>
+  <link rel="stylesheet" href="styles.css?v=5">
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <div class="nav-left"></div>
+    <div class="nav-logo">
+      <a href="index.html">
+        <img src="assets/logo-full-official.PNG" alt="A2 Investment Partners">
+      </a>
+    </div>
+    <div class="nav-right">
+      <a href="contact.html" class="nav-cta" style="background:var(--navy-800);color:var(--white);">Contact Us</a>
+    </div>
+    <div class="nav-hamburger" id="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <div id="mobile-nav" style="
+    display:none; position:fixed; top:68px; left:0; right:0; bottom:0;
+    background:var(--navy-800); z-index:190; padding:48px 28px;
+    flex-direction:column; gap:32px;
+  ">
+    <a href="contact.html" class="nav-link" style="color:var(--white);font-size:13px;">Contact</a>
+  </div>
+
+
+  <!-- PAGE HERO -->
+  <div class="page-hero">
+    <div class="page-hero-inner">
+      <h1 class="page-h">Let's start<br>a conversation</h1>
+      <p class="page-sub">
+        Whether you're an investor, insurance carrier partner, roofing contractor, or industry advisor — we'd like to hear from you.
+      </p>
+    </div>
+  </div>
+
+
+  <!-- CONTACT SECTION -->
+  <section class="section section--white contact-section">
+    <div class="section-inner">
+      <div class="contact-grid">
+
+        <!-- FORM -->
+        <div>
+          <div class="section-tag" style="margin-bottom:36px;">
+            <span class="section-tag-text">Send a Message</span>
+          </div>
+
+          <form id="contact-form" class="contact-form" novalidate>
+            <div class="form-row">
+              <div class="form-field">
+                <label class="form-label" for="first-name">First Name</label>
+                <input class="form-input" type="text" id="first-name" name="first-name" required placeholder="">
+              </div>
+              <div class="form-field">
+                <label class="form-label" for="last-name">Last Name</label>
+                <input class="form-input" type="text" id="last-name" name="last-name" required placeholder="">
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label class="form-label" for="company">Company / Organization</label>
+              <input class="form-input" type="text" id="company" name="company" placeholder="">
+            </div>
+
+            <div class="form-field">
+              <label class="form-label" for="email">Email Address</label>
+              <input class="form-input" type="email" id="email" name="email" required placeholder="">
+            </div>
+
+            <div class="form-field">
+              <label class="form-label" for="inquiry-type">Nature of Inquiry</label>
+              <select class="form-select" id="inquiry-type" name="inquiry-type">
+                <option value="" disabled selected>Select one…</option>
+                <option value="investor">Investor / Capital Partner</option>
+                <option value="carrier">Insurance Carrier Partner</option>
+                <option value="contractor">Roofing Contractor</option>
+                <option value="advisor">Industry Advisor</option>
+                <option value="press">Press / Media</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+
+            <div class="form-field">
+              <label class="form-label" for="message">Message</label>
+              <textarea class="form-textarea" id="message" name="message" rows="5" required placeholder="Tell us about yourself and what you're looking for…"></textarea>
+            </div>
+
+            <div style="margin-top:8px;">
+              <button type="submit" class="btn-primary" style="width:100%;justify-content:center;">
+                Send Message
+              </button>
+            </div>
+
+            <div id="form-success" style="display:none;margin-top:16px;padding:16px;background:rgba(21,46,82,0.08);border:1px solid rgba(21,46,82,0.25);font-size:13px;color:var(--navy-700);">
+              Thank you — we'll be in touch shortly.
+            </div>
+          </form>
+        </div>
+
+        <!-- CONTACT INFO -->
+        <div class="contact-info">
+          <div class="section-tag" style="margin-bottom:36px;">
+            <span class="section-tag-text">Direct Contact</span>
+          </div>
+
+          <div class="contact-info-item">
+            <div class="contact-info-label">Email</div>
+            <div class="contact-info-value">
+              <a href="mailto:info@a2-partners.com">info@a2-partners.com</a>
+            </div>
+          </div>
+
+          <div class="contact-divider"></div>
+
+          <div class="contact-info-item">
+            <div class="contact-info-label">Nashville Office</div>
+            <div class="contact-info-value">Nashville, TN</div>
+          </div>
+
+          <div class="contact-info-item">
+            <div class="contact-info-label">New York Office</div>
+            <div class="contact-info-value">New York, NY</div>
+          </div>
+
+          <div class="contact-divider"></div>
+
+          <div style="font-size:13px;font-weight:300;color:var(--text-mid);line-height:1.8;">
+            We respond to all inquiries within one business day.
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div>
+          <img src="assets/logo-full-official.PNG" alt="A2 Investment Partners" class="footer-logo-img">
+          <p class="footer-desc">A private holding company building scalable platforms in services and specialty insurance.</p>
+        </div>
+        <div>
+          <div class="footer-col-title">Company</div>
+          <div class="footer-links">
+            <a href="index.html#about" class="footer-link">About A2</a>
+            <a href="index.html#focus" class="footer-link">Investment Focus</a>
+            <a href="contact.html" class="footer-link">Contact</a>
+          </div>
+        </div>
+        <div>
+          <div class="footer-col-title">Contact</div>
+          <div class="footer-links">
+            <a href="mailto:info@a2-partners.com" class="footer-link">info@a2-partners.com</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span class="footer-copy">© 2026 A2 Investment Partners. All rights reserved.</span>
+        <span class="footer-locs">Nashville, TN &nbsp;·&nbsp; New York, NY</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const hamburger = document.getElementById('hamburger');
+    const mobileNav = document.getElementById('mobile-nav');
+    hamburger.addEventListener('click', () => {
+      mobileNav.style.display = mobileNav.style.display === 'flex' ? 'none' : 'flex';
+    });
+
+    const nav = document.getElementById('nav');
+    window.addEventListener('scroll', () => {
+      nav.style.boxShadow = window.scrollY > 10 ? '0 2px 24px rgba(0,0,0,0.08)' : 'none';
+    });
+
+    document.getElementById('contact-form').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const required = this.querySelectorAll('[required]');
+      let valid = true;
+      required.forEach(f => {
+        if (!f.value.trim()) {
+          f.style.borderBottomColor = '#E53E3E';
+          valid = false;
+        } else {
+          f.style.borderBottomColor = '';
+        }
+      });
+      if (!valid) return;
+      document.getElementById('form-success').style.display = 'block';
+      this.querySelectorAll('input, select, textarea').forEach(f => f.value = '');
+    });
+  </script>
+</body>
+</html>
