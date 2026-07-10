@@ -199,6 +199,31 @@
         }
       });
       if (!valid) return;
+
+      // Build a pre-filled email to info@a2-partners.com and open the visitor's mail client
+      const val = id => (document.getElementById(id).value || '').trim();
+      const firstName = val('first-name');
+      const lastName  = val('last-name');
+      const company   = val('company');
+      const email     = val('email');
+      const inquirySel = document.getElementById('inquiry-type');
+      const inquiry   = inquirySel.selectedIndex > 0 ? inquirySel.options[inquirySel.selectedIndex].text : '';
+      const message   = val('message');
+
+      const subject = `Website inquiry from ${firstName} ${lastName}`.trim();
+      const body = [
+        `Name: ${firstName} ${lastName}`,
+        `Email: ${email}`,
+        company ? `Company: ${company}` : null,
+        inquiry ? `Nature of inquiry: ${inquiry}` : null,
+        '',
+        'Message:',
+        message
+      ].filter(line => line !== null).join('\n');
+
+      window.location.href =
+        `mailto:info@a2-partners.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+
       document.getElementById('form-success').style.display = 'block';
       this.querySelectorAll('input, select, textarea').forEach(f => f.value = '');
     });
