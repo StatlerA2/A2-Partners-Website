@@ -1,5 +1,5 @@
 /* ============================================================
-   A2 Investment Partners — styles.css
+   A2 Partners — styles.css
    Palette: Navy · Ice Blue · Light Gray · Black · White
    Fonts: Cormorant Garamond (display) + Jost (body)
    ============================================================ */
@@ -88,7 +88,7 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
   justify-content: center;
   padding: 0 40px;
 }
-.nav-logo img { height: 90px; width: auto; }
+.nav-logo img { height: 62px; width: auto; }
 
 .nav-cta {
   display: inline-flex;
@@ -762,13 +762,11 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
 }
 
 .footer-logo-img {
-  height: 72px;
+  height: 56px;
   width: auto;
   max-width: none;
   display: block;
   margin-bottom: 4px;
-  filter: invert(1) grayscale(1) brightness(2);
-  mix-blend-mode: screen;
 }
 
 .footer-desc {
@@ -1450,7 +1448,7 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
     grid-column: 3;
     justify-self: end;
   }
-  .nav-logo img { height: 64px; }
+  .nav-logo img { height: 46px; }
 
   .hero-inner { padding: 64px 28px; }
   .stats-bar { padding: 48px 28px; }
