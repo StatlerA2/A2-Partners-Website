@@ -1500,3 +1500,13 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
   .platform-stat { border-left: none !important; border-top: 1px solid var(--border-l) !important; }
   .platform-stat:first-child { border-top: none !important; }
 }
+
+/* Holdings on phones: logos fit their card, and an open profile stacks so the page never scrolls sideways */
+@media (max-width: 640px) {
+  .platform-card { padding: 36px 28px; min-width: 0; width: 100%; }
+  .platform-card-logo { width: auto; max-width: 100%; }
+  .platform-card-logo img { max-width: 100%; height: auto !important; max-height: 72px; }
+  .platform-detail { padding: 36px 24px; }
+  .platform-detail-header { grid-template-columns: 1fr; gap: 24px; margin-bottom: 28px; }
+  .platform-detail-logo img { max-width: 100%; height: auto !important; max-height: 56px; }
+}

@@ -44,7 +44,7 @@
     ]
   }
   </script>
-  <link rel="stylesheet" href="styles.css?v=7">
+  <link rel="stylesheet" href="styles.css?v=8">
 </head>
 <body>
 
@@ -225,6 +225,16 @@
             <div class="platform-card-click-hint">Click to view profile →</div>
           </div>
         </div>
+        <div class="platform-card" data-status="current" onclick="togglePlatformDetail('ashcreek')">
+          <div class="platform-card-logo">
+            <img src="assets/Ashcreek Reinsurance Logo.png" alt="Ashcreek Reinsurance" style="height:64px">
+          </div>
+          <div class="platform-card-hover-overlay">
+            <div class="platform-card-hover-name">Ashcreek Reinsurance</div>
+            <div class="platform-card-hover-desc">Reinsurance for warranty and specialty insurance programs.</div>
+            <div class="platform-card-click-hint">Click to view profile →</div>
+          </div>
+        </div>
       </div>
 
       <!-- SERVICE GUARD DETAIL PANEL -->
@@ -252,6 +262,34 @@
           The platform is designed to help contractors accelerate their retail and insurance business, deliver stronger protection to their customers, reduce the exposure that comes with company-issued warranties, and handle warranty-backed roof issues after installation with a clearer, more consistent process.
         </p>
         <button class="platform-detail-close" onclick="togglePlatformDetail('service-guard')">
+          ← Close Profile
+        </button>
+      </div>
+
+      <!-- ASHCREEK DETAIL PANEL -->
+      <div id="ashcreek-detail" class="platform-detail" style="display:none;">
+        <div class="platform-detail-header">
+          <div class="platform-detail-logo">
+            <img src="assets/Ashcreek Reinsurance Logo.png" alt="Ashcreek Reinsurance" style="height:60px">
+          </div>
+          <div>
+            <div class="platform-detail-name">Ashcreek Reinsurance</div>
+            <div class="platform-detail-contacts">
+              <div class="platform-detail-contact">
+                <strong>Contact</strong>
+                <a href="mailto:adam@a2-partners.com">adam@a2-partners.com</a>
+              </div>
+              <div class="platform-detail-contact">
+                <strong>Website</strong>
+                <a href="https://ashcreekre.com" target="_blank" rel="noopener">ashcreekre.com</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <p class="platform-detail-desc">
+          Ashcreek takes on part of the risk behind warranty and specialty insurance programs, so the companies that run them can keep their promises and grow. It works with insurance companies, program administrators and warranty providers.
+        </p>
+        <button class="platform-detail-close" onclick="togglePlatformDetail('ashcreek')">
           ← Close Profile
         </button>
       </div>
@@ -364,6 +402,7 @@
     function togglePlatformDetail(platform) {
       const detail = document.getElementById(platform + '-detail');
       const isOpen = detail.style.display === 'block';
+      document.querySelectorAll('.platform-detail').forEach(d => { d.style.display = 'none'; });   // one profile open at a time
       detail.style.display = isOpen ? 'none' : 'block';
       if (!isOpen) {
         setTimeout(() => {
